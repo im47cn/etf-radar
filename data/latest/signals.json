@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-28T12:03:08.308868+08:00",
+  "generated_at": "2026-11-30T15:55:39.112006+08:00",
   "theme_signals": [
     {
       "theme_id": "storage_dram",
@@ -17,16 +17,16 @@
     },
     {
       "theme_id": "semiconductor",
-      "signal": null,
+      "signal": "transmission",
       "direction": "up",
       "direction_tier": null,
-      "trigger_cn_etf": null,
+      "trigger_cn_etf": "159516",
       "votes": {
-        "short": null,
+        "short": "transmission",
         "mid": null,
-        "long": null
+        "long": "transmission"
       },
-      "description": "美股半导体 composite 36 动量观察中"
+      "description": "美股 composite 36 领先, A股尚未同步"
     },
     {
       "theme_id": "cybersecurity",
@@ -217,7 +217,7 @@
       "direction_tier": "high",
       "trigger_cn_etf": "159851",
       "votes": {
-        "short": "transmission",
+        "short": null,
         "mid": "transmission",
         "long": "transmission"
       },
@@ -460,11 +460,11 @@
       "cn_code": "159516",
       "mapping_score": 3,
       "confidence": 60,
-      "signal": null,
+      "signal": "transmission",
       "votes": {
-        "short": null,
+        "short": "transmission",
         "mid": null,
-        "long": "divergence"
+        "long": "transmission"
       }
     },
     {
@@ -534,7 +534,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": null,
+        "short": "transmission",
         "mid": null,
         "long": null
       }
@@ -559,7 +559,7 @@
       "signal": null,
       "votes": {
         "short": "resonance",
-        "mid": null,
+        "mid": "transmission",
         "long": null
       }
     },
@@ -570,7 +570,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": null,
+        "short": "resonance",
         "mid": null,
         "long": null
       }
@@ -582,7 +582,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": "resonance",
+        "short": null,
         "mid": null,
         "long": null
       }
@@ -590,7 +590,7 @@
     {
       "theme_id": "cn_base_metals",
       "cn_code": "512400",
-      "mapping_score": 44,
+      "mapping_score": 43,
       "confidence": 60,
       "signal": null,
       "votes": {
@@ -606,7 +606,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": "transmission",
+        "short": null,
         "mid": null,
         "long": null
       }
@@ -642,7 +642,7 @@
       "confidence": 90,
       "signal": "transmission",
       "votes": {
-        "short": "transmission",
+        "short": null,
         "mid": "transmission",
         "long": "transmission"
       }
@@ -678,7 +678,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": null,
+        "short": "transmission",
         "mid": "resonance",
         "long": null
       }
@@ -690,7 +690,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": null,
+        "short": "resonance",
         "mid": null,
         "long": null
       }
@@ -727,7 +727,7 @@
       "signal": null,
       "votes": {
         "short": "transmission",
-        "mid": "resonance",
+        "mid": null,
         "long": "divergence"
       }
     },

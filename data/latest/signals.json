@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T07:05:46.108469+08:00",
+  "generated_at": "2026-12-01T18:42:05.494617+08:00",
   "theme_signals": [
     {
       "theme_id": "storage_dram",
@@ -17,16 +17,16 @@
     },
     {
       "theme_id": "semiconductor",
-      "signal": null,
+      "signal": "transmission",
       "direction": "up",
       "direction_tier": "high",
-      "trigger_cn_etf": null,
+      "trigger_cn_etf": "159516",
       "votes": {
-        "short": null,
-        "mid": null,
-        "long": null
+        "short": "resonance",
+        "mid": "transmission",
+        "long": "transmission"
       },
-      "description": "美股半导体 composite 47 动量观察中"
+      "description": "美股 composite 47 领先, A股尚未同步"
     },
     {
       "theme_id": "cybersecurity",
@@ -56,16 +56,16 @@
     },
     {
       "theme_id": "energy_oil",
-      "signal": "resonance",
+      "signal": null,
       "direction": "up",
       "direction_tier": "high",
-      "trigger_cn_etf": "162411",
+      "trigger_cn_etf": null,
       "votes": {
-        "short": "resonance",
+        "short": null,
         "mid": null,
-        "long": "resonance"
+        "long": null
       },
-      "description": "美股原油/油气 composite 63 动量观察中, 共振偏多（高置信）"
+      "description": "美股原油/油气 composite 63 动量观察中"
     },
     {
       "theme_id": "cn_coal",
@@ -121,16 +121,16 @@
     },
     {
       "theme_id": "robotics",
-      "signal": null,
+      "signal": "transmission",
       "direction": "up",
       "direction_tier": "high",
-      "trigger_cn_etf": null,
+      "trigger_cn_etf": "159559",
       "votes": {
-        "short": null,
-        "mid": null,
+        "short": "transmission",
+        "mid": "transmission",
         "long": null
       },
-      "description": "美股机器人 composite 45 动量观察中"
+      "description": "美股 composite 45 领先, A股尚未同步"
     },
     {
       "theme_id": "gold",
@@ -308,7 +308,7 @@
       "direction_tier": null,
       "trigger_cn_etf": "159936",
       "votes": {
-        "short": "transmission",
+        "short": null,
         "mid": "transmission",
         "long": "transmission"
       },
@@ -460,11 +460,11 @@
       "cn_code": "159516",
       "mapping_score": 6,
       "confidence": 60,
-      "signal": null,
+      "signal": "transmission",
       "votes": {
         "short": "resonance",
-        "mid": null,
-        "long": null
+        "mid": "transmission",
+        "long": "transmission"
       }
     },
     {
@@ -508,9 +508,9 @@
       "cn_code": "162411",
       "mapping_score": 28,
       "confidence": 90,
-      "signal": "resonance",
+      "signal": null,
       "votes": {
-        "short": "resonance",
+        "short": null,
         "mid": null,
         "long": "resonance"
       }
@@ -556,9 +556,9 @@
       "cn_code": "159559",
       "mapping_score": 60,
       "confidence": 90,
-      "signal": null,
+      "signal": "transmission",
       "votes": {
-        "short": "resonance",
+        "short": "transmission",
         "mid": "transmission",
         "long": null
       }
@@ -582,7 +582,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": "resonance",
+        "short": null,
         "mid": null,
         "long": null
       }
@@ -666,7 +666,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": "transmission",
+        "short": null,
         "mid": null,
         "long": "resonance"
       }
@@ -678,7 +678,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": null,
+        "short": "transmission",
         "mid": null,
         "long": null
       }
@@ -750,7 +750,7 @@
       "confidence": 60,
       "signal": "transmission",
       "votes": {
-        "short": "transmission",
+        "short": null,
         "mid": "transmission",
         "long": "transmission"
       }

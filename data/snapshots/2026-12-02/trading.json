@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-02T07:23:10.260616+00:00",
+  "environment": {
+    "regime": "defense",
+    "indices": [
+      {
+        "code": "000300",
+        "name": "沪深300",
+        "template_pass": 2,
+        "criteria": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        "close": 4082.268
+      },
+      {
+        "code": "000905",
+        "name": "中证500",
+        "template_pass": 1,
+        "criteria": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "close": 6496.361
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "template_pass": 2,
+        "criteria": [
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "close": 2469.092
+      }
+    ],
+    "breadth": {
+      "source": "market_temperature.json",
+      "as_of": "2026-12-01",
+      "stale": false,
+      "ma20_pct": 0.312,
+      "ma60_pct": 0.159,
+      "ma120_pct": 0.149
+    },
+    "source_status": {
+      "indices": "ok",
+      "rs_benchmark": "ok",
+      "spot": "ok",
+      "breadth": "ok",
+      "universe": "ok",
+      "vol": "ok"
+    }
+  },
+  "candidates": [],
+  "universe_stats": {
+    "total": 5585,
+    "tradable": 2652,
+    "stage2": 2652,
+    "vcp": 0,
+    "top": 0
+  }
+}

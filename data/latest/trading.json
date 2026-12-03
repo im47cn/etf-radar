@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T07:23:10.260616+00:00",
+  "generated_at": "2026-12-03T11:53:18.086475+00:00",
   "environment": {
     "regime": "defense",
     "indices": [
@@ -18,7 +18,7 @@
           false,
           true
         ],
-        "close": 4082.268
+        "close": 4059.932
       },
       {
         "code": "000905",
@@ -34,7 +34,7 @@
           false,
           true
         ],
-        "close": 6496.361
+        "close": 6594.307
       },
       {
         "code": "399006",
@@ -50,16 +50,16 @@
           false,
           true
         ],
-        "close": 2469.092
+        "close": 2464.506
       }
     ],
     "breadth": {
       "source": "market_temperature.json",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-02",
       "stale": false,
-      "ma20_pct": 0.312,
-      "ma60_pct": 0.159,
-      "ma120_pct": 0.149
+      "ma20_pct": 0.41,
+      "ma60_pct": 0.179,
+      "ma120_pct": 0.164
     },
     "source_status": {
       "indices": "ok",
@@ -70,12 +70,36 @@
       "vol": "ok"
     }
   },
-  "candidates": [],
+  "candidates": [
+    {
+      "code": "000739",
+      "name": "普洛药业",
+      "composite_score": 5.2,
+      "stage": 3,
+      "template_pass": 5,
+      "rs_pct": 71.7,
+      "vcp": {
+        "contractions": 2,
+        "depth_pct": 33.3,
+        "quality": 0.2845,
+        "volume_dryup": true
+      },
+      "pivot": 27.61,
+      "buy_zone_low": 27.61,
+      "buy_zone_high": 28.9905,
+      "stop": 25.4012,
+      "state": "watch",
+      "limit_up_unexecutable": false,
+      "chg_pct": 0.88,
+      "board": "main",
+      "vol_forecast_ann": null
+    }
+  ],
   "universe_stats": {
-    "total": 5585,
-    "tradable": 2652,
-    "stage2": 2652,
-    "vcp": 0,
-    "top": 0
+    "total": 5587,
+    "tradable": 2606,
+    "stage2": 2606,
+    "vcp": 1,
+    "top": 1
   }
 }

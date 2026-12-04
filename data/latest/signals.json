@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T19:09:31.595017+08:00",
+  "generated_at": "2026-12-04T21:44:29.582961+08:00",
   "theme_signals": [
     {
       "theme_id": "storage_dram",
@@ -43,29 +43,29 @@
     },
     {
       "theme_id": "ai_compute",
-      "signal": null,
+      "signal": "transmission",
       "direction": "up",
       "direction_tier": "high",
+      "trigger_cn_etf": "515980",
+      "votes": {
+        "short": "transmission",
+        "mid": null,
+        "long": "transmission"
+      },
+      "description": "美股 composite 62 领先, A股尚未同步"
+    },
+    {
+      "theme_id": "energy_oil",
+      "signal": null,
+      "direction": "up",
+      "direction_tier": null,
       "trigger_cn_etf": null,
       "votes": {
         "short": null,
         "mid": null,
         "long": null
       },
-      "description": "美股AI算力 composite 62 动量观察中"
-    },
-    {
-      "theme_id": "energy_oil",
-      "signal": "resonance",
-      "direction": "up",
-      "direction_tier": null,
-      "trigger_cn_etf": "162411",
-      "votes": {
-        "short": "resonance",
-        "mid": null,
-        "long": "resonance"
-      },
-      "description": "美股原油/油气 composite 68 动量观察中, 共振偏多"
+      "description": "美股原油/油气 composite 68 动量观察中"
     },
     {
       "theme_id": "cn_coal",
@@ -204,7 +204,7 @@
       "direction_tier": "high",
       "trigger_cn_etf": "512800",
       "votes": {
-        "short": null,
+        "short": "transmission",
         "mid": "transmission",
         "long": "transmission"
       },
@@ -464,7 +464,7 @@
       "votes": {
         "short": "resonance",
         "mid": null,
-        "long": null
+        "long": "divergence"
       }
     },
     {
@@ -484,9 +484,9 @@
       "cn_code": "515980",
       "mapping_score": 37,
       "confidence": 90,
-      "signal": null,
+      "signal": "transmission",
       "votes": {
-        "short": "resonance",
+        "short": "transmission",
         "mid": null,
         "long": "transmission"
       }
@@ -498,7 +498,7 @@
       "confidence": 60,
       "signal": null,
       "votes": {
-        "short": "resonance",
+        "short": "transmission",
         "mid": null,
         "long": "divergence"
       }
@@ -508,9 +508,9 @@
       "cn_code": "162411",
       "mapping_score": 28,
       "confidence": 90,
-      "signal": "resonance",
+      "signal": null,
       "votes": {
-        "short": "resonance",
+        "short": null,
         "mid": null,
         "long": "resonance"
       }
@@ -522,7 +522,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": "resonance",
+        "short": "transmission",
         "mid": null,
         "long": null
       }
@@ -546,7 +546,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": null,
+        "short": "transmission",
         "mid": null,
         "long": null
       }
@@ -570,7 +570,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": "resonance",
+        "short": "transmission",
         "mid": null,
         "long": null
       }
@@ -582,7 +582,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": "resonance",
+        "short": "transmission",
         "mid": null,
         "long": null
       }
@@ -594,7 +594,7 @@
       "confidence": 60,
       "signal": null,
       "votes": {
-        "short": "resonance",
+        "short": "transmission",
         "mid": null,
         "long": null
       }
@@ -630,7 +630,7 @@
       "confidence": 90,
       "signal": "transmission",
       "votes": {
-        "short": null,
+        "short": "transmission",
         "mid": "transmission",
         "long": "transmission"
       }
@@ -654,7 +654,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": "resonance",
+        "short": "transmission",
         "mid": null,
         "long": null
       }
@@ -664,9 +664,9 @@
       "cn_code": "512290",
       "mapping_score": 12,
       "confidence": 90,
-      "signal": "resonance",
+      "signal": "transmission",
       "votes": {
-        "short": "resonance",
+        "short": "transmission",
         "mid": "transmission",
         "long": "resonance"
       }
@@ -714,7 +714,7 @@
       "confidence": 90,
       "signal": null,
       "votes": {
-        "short": "resonance",
+        "short": "transmission",
         "mid": null,
         "long": null
       }
@@ -739,7 +739,7 @@
       "signal": null,
       "votes": {
         "short": "transmission",
-        "mid": null,
+        "mid": "resonance",
         "long": null
       }
     },
